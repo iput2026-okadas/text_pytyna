@@ -1,0 +1,8 @@
+<RCC>
+  <qresource prefix="re">
+    <file>img/angry.png</file>
+    <file>img/empty.png</file>
+    <file>img/happy.png</file>
+    <file>img/talk.png</file>
+  </qresource>
+</RCC>
